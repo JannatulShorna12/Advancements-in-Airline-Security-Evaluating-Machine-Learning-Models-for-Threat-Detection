@@ -453,8 +453,11 @@ CITATION.cff        how to cite the paper and this repository
   feature run's record [extract_features.json](results/features/extract_features.json). The Kaggle user
   name in the input paths of the run records is replaced by `<kaggle-user>`.
 - **Determinism.** Each seed fixes the split, the cross-validation folds and the model randomness;
-  the models trained on the CPU. Rebuilding the tables reproduces the stored CSV files byte for byte,
-  which the GitHub workflow checks on every push.
+  the models trained on the CPU. The stored tables and figures were built on macOS with the pinned
+  versions, and rebuilding them there reproduces the CSV files byte for byte. On Linux, as in the
+  GitHub workflow, the maths library rounds differently: in the GitHub run 13 of the 20 tables differ
+  in the last digit of some numbers, by at most 4.4e-16. On every push the workflow rebuilds the tables
+  and checks that every text cell is identical and every number equal to 1e-9.
 
 The code version of a checkout, from the repository root:
 

@@ -37,10 +37,33 @@ jobs:
       - name: Install pinned dependencies
         run: python -m pip install $PINNED
       - name: Rebuild every table and figure from the stored results
-        run: python scripts/make_report.py --results results --figures figures
+        run: |
+          cp -r results/tables "$RUNNER_TEMP/stored_tables"
+          python scripts/make_report.py --results results --figures figures
+      # The stored tables were built on macOS; another platform's maths library can change the last
+      # digits of a float. Text cells, columns and rows must match exactly, numbers to 1e-9.
       - name: Tables match the stored ones
-        run: git diff --stat --exit-code -- results/tables
+        run: |
+          python - <<'EOF'
+          import os, pathlib, numpy as np, pandas as pd
+          old, new = pathlib.Path(os.environ["RUNNER_TEMP"], "stored_tables"), pathlib.Path("results/tables")
+          names = sorted(p.name for p in old.glob("*.csv"))
+          bad = [] if names == sorted(p.name for p in new.glob("*.csv")) else ["file list"]
+          for name in names:
+              a, b = pd.read_csv(old / name), pd.read_csv(new / name)
+              num = a.select_dtypes("number").columns
+              same = list(a.columns) == list(b.columns) and a.shape == b.shape and list(num) == list(b.select_dtypes("number").columns)
+              gap = np.nanmax(np.abs(a[num].to_numpy() - b[num].to_numpy()), initial=0.0) if same else float("nan")
+              ok = same and a.drop(columns=num).fillna("").astype(str).equals(b.drop(columns=num).fillna("").astype(str))
+              ok = ok and np.allclose(a[num], b[num], rtol=1e-9, atol=1e-12, equal_nan=True)
+              print(f"{name}: {'identical' if (old / name).read_bytes() == (new / name).read_bytes() else 'equal to 1e-9' if ok else 'DIFFERENT'}"
+                    f" (largest difference {gap:.1e})")
+              bad += [] if ok else [name]
+          raise SystemExit(f"tables differ: {bad}" if bad else 0)
+          EOF
       - uses: actions/upload-artifact@v4
         with:
-          name: figures
-          path: figures/
+          name: tables-and-figures
+          path: |
+            results/tables/
+            figures/
