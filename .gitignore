@@ -1,0 +1,19 @@
+# Python and editor caches
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.DS_Store
+
+# Data and CNN features: not redistributed; see README, Data availability and Run
+/data/
+/features/
+
+# Model checkpoints
+*.pt
+*.pth
+*.ckpt
+*.joblib
+*.pkl

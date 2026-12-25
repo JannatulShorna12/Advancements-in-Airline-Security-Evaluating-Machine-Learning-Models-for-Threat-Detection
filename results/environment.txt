@@ -1,0 +1,10 @@
+# Library versions recorded by the Kaggle kernels behind results/ (results/logs/paper_pipeline_*.json,
+# results/features/extract_features.json). The kernels recorded only these packages.
+
+airsec-compass-paper-class-a: python 3.13.18, 4 CPUs, code 7b59e4da6465: numpy==2.1.3 pandas==2.3.3 scikit-learn==1.6.1 scipy==1.16.3 joblib==1.6.0 torch==2.11.0+cpu matplotlib==3.10.0
+airsec-compass-paper-class-b: python 3.13.18, 4 CPUs, code 7b59e4da6465: numpy==2.1.3 pandas==2.3.3 scikit-learn==1.6.1 scipy==1.16.3 joblib==1.6.0 torch==2.11.0+cpu matplotlib==3.10.0
+airsec-compass-paper-object-a: python 3.13.18, 4 CPUs, code 7b59e4da6465: numpy==2.1.3 pandas==2.3.3 scikit-learn==1.6.1 scipy==1.16.3 joblib==1.6.0 torch==2.11.0+cpu matplotlib==3.10.0
+airsec-compass-paper-object-b: python 3.13.18, 4 CPUs, code 7b59e4da6465: numpy==2.1.3 pandas==2.3.3 scikit-learn==1.6.1 scipy==1.16.3 joblib==1.6.0 torch==2.11.0+cpu matplotlib==3.10.0
+airsec-compass-paper-view-a: python 3.13.18, 4 CPUs, code 7b59e4da6465: numpy==2.1.3 pandas==2.3.3 scikit-learn==1.6.1 scipy==1.16.3 joblib==1.6.0 torch==2.11.0+cpu matplotlib==3.10.0
+airsec-compass-paper-view-b: python 3.13.16, 4 CPUs, code 7b59e4da6465: numpy==2.1.3 pandas==2.3.3 scikit-learn==1.6.1 scipy==1.16.3 joblib==1.6.0 torch==2.11.0+cu130 matplotlib==3.10.0
+airsec-compass-features: python 3.13.16, device cuda, code 7b59e4da6465: torch==2.11.0+cu130

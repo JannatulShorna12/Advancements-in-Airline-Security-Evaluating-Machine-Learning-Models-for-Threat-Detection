@@ -1,0 +1,63 @@
+[{"stream_name":"stdout","time":1.717656147,"data":"code version 7b59e4da6465 args ['--protocols', 'view', '--seeds', '5', '6', '7', '8', '9']\n"}
+,{"stream_name":"stdout","time":26.594235563,"data":".............................                                            [100%]\n"}
+,{"stream_name":"stdout","time":26.594268038,"data":"=============================== warnings summary ===============================\n"}
+,{"stream_name":"stdout","time":26.594272939,"data":"tests/test_core.py: 36 warnings\n"}
+,{"stream_name":"stdout","time":26.594276529,"data":"  /usr/local/lib/python3.13/dist-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.\n"}
+,{"stream_name":"stdout","time":26.594281439,"data":"    opt_res = optimize.minimize(\n"}
+,{"stream_name":"stdout","time":26.594286284,"data":"\n"}
+,{"stream_name":"stdout","time":26.594292935,"data":"-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n"}
+,{"stream_name":"stdout","time":26.594295358,"data":"29 passed, 36 warnings in 14.70s\n"}
+,{"stream_name":"stdout","time":26.594297642,"data":"\n"}
+,{"stream_name":"stdout","time":29.162820242,"data":"1901 scans, 258 threats, views ['densenet201_colour', 'densenet201_xray5', 'densenet201_hr_colour', 'densenet201_hr_xray5', 'dinov2_vitb14_colour', 'dinov2_vitb14_xray5', 'dinov2_vitb14_hr_colour', 'dinov2_vitb14_hr_xray5', 'summary30']\n"}
+,{"stream_name":"stdout","time":88.82969419,"data":"[view seed 8] searched DT (58s)\n"}
+,{"stream_name":"stdout","time":89.053711798,"data":"[view seed 5] searched DT (58s)\n"}
+,{"stream_name":"stdout","time":89.151347402,"data":"[view seed 6] searched DT (58s)\n"}
+,{"stream_name":"stdout","time":89.250802939,"data":"[view seed 7] searched DT (58s)\n"}
+,{"stream_name":"stdout","time":2414.116286552,"data":"[view seed 8] searched RF (2383s)\n"}
+,{"stream_name":"stdout","time":2418.228701986,"data":"[view seed 5] searched RF (2387s)\n"}
+,{"stream_name":"stdout","time":2431.595693992,"data":"[view seed 6] searched RF (2400s)\n"}
+,{"stream_name":"stdout","time":2448.391437652,"data":"[view seed 7] searched RF (2417s)\n"}
+,{"stream_name":"stdout","time":2468.595353017,"data":"[view seed 8] searched SVM (2437s)\n"}
+,{"stream_name":"stdout","time":2472.028566479,"data":"[view seed 5] searched SVM (2441s)\n"}
+,{"stream_name":"stdout","time":2488.35624897,"data":"[view seed 6] searched SVM (2457s)\n"}
+,{"stream_name":"stdout","time":2504.124444935,"data":"[view seed 7] searched SVM (2473s)\n"}
+,{"stream_name":"stdout","time":4754.100844886,"data":"[view seed 5] searched NN (4723s)\n"}
+,{"stream_name":"stdout","time":4863.045897049,"data":"[view seed 6] searched NN (4832s)\n"}
+,{"stream_name":"stdout","time":4877.263375766,"data":"[view seed 8] searched NN (4846s)\n"}
+,{"stream_name":"stderr","time":4910.850584624,"data":"/tmp/airsec_code/src/airsec/pipeline.py:140: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`\n"}
+,{"stream_name":"stderr","time":4910.850647223,"data":"  predictions[f\"{key}|{pool}|score\"] = s\n"}
+,{"stream_name":"stderr","time":4910.851094208,"data":"/tmp/airsec_code/src/airsec/pipeline.py:141: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`\n"}
+,{"stream_name":"stderr","time":4910.851128624,"data":"  predictions[f\"{key}|{pool}|pred\"] = tuned\n"}
+,{"stream_name":"stdout","time":4911.099246942,"data":"[view seed 5] done in 4879.7s\n"}
+,{"stream_name":"stdout","time":4966.08704071,"data":"[view seed 9] searched DT (55s)\n"}
+,{"stream_name":"stderr","time":5039.296473428,"data":"/tmp/airsec_code/src/airsec/pipeline.py:140: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`\n"}
+,{"stream_name":"stderr","time":5039.296523847,"data":"  predictions[f\"{key}|{pool}|score\"] = s\n"}
+,{"stream_name":"stderr","time":5039.297300595,"data":"/tmp/airsec_code/src/airsec/pipeline.py:141: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`\n"}
+,{"stream_name":"stderr","time":5039.297324943,"data":"  predictions[f\"{key}|{pool}|pred\"] = tuned\n"}
+,{"stream_name":"stdout","time":5039.566199452,"data":"[view seed 8] done in 5008.1s\n"}
+,{"stream_name":"stderr","time":5043.984747667,"data":"/tmp/airsec_code/src/airsec/pipeline.py:140: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`\n"}
+,{"stream_name":"stderr","time":5043.984815872,"data":"  predictions[f\"{key}|{pool}|score\"] = s\n"}
+,{"stream_name":"stderr","time":5043.985282251,"data":"/tmp/airsec_code/src/airsec/pipeline.py:141: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`\n"}
+,{"stream_name":"stderr","time":5043.985302789,"data":"  predictions[f\"{key}|{pool}|pred\"] = tuned\n"}
+,{"stream_name":"stdout","time":5044.157838367,"data":"[view seed 6] done in 5012.8s\n"}
+,{"stream_name":"stdout","time":5270.511065172,"data":"[view seed 7] searched NN (5239s)\n"}
+,{"stream_name":"stderr","time":5392.796698254,"data":"/tmp/airsec_code/src/airsec/pipeline.py:140: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`\n"}
+,{"stream_name":"stderr","time":5392.7967441,"data":"  predictions[f\"{key}|{pool}|score\"] = s\n"}
+,{"stream_name":"stderr","time":5392.797154798,"data":"/tmp/airsec_code/src/airsec/pipeline.py:141: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`\n"}
+,{"stream_name":"stderr","time":5392.797175614,"data":"  predictions[f\"{key}|{pool}|pred\"] = tuned\n"}
+,{"stream_name":"stdout","time":5392.96968192,"data":"[view seed 7] done in 5361.6s\n"}
+,{"stream_name":"stdout","time":6598.061864595,"data":"[view seed 9] searched RF (1687s)\n"}
+,{"stream_name":"stdout","time":6628.829427831,"data":"[view seed 9] searched SVM (1718s)\n"}
+,{"stream_name":"stdout","time":8105.966829301,"data":"[view seed 9] searched NN (3195s)\n"}
+,{"stream_name":"stderr","time":8227.425258818,"data":"/tmp/airsec_code/src/airsec/pipeline.py:140: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`\n"}
+,{"stream_name":"stderr","time":8227.425322736,"data":"  predictions[f\"{key}|{pool}|score\"] = s\n"}
+,{"stream_name":"stderr","time":8227.425502881,"data":"/tmp/airsec_code/src/airsec/pipeline.py:141: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`\n"}
+,{"stream_name":"stderr","time":8227.425510723,"data":"  predictions[f\"{key}|{pool}|pred\"] = tuned\n"}
+,{"stream_name":"stdout","time":8227.596572716,"data":"[view seed 9] done in 3316.1s\n"}
+,{"stream_name":"stderr","time":8230.876477738,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":8230.876503901,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":8231.137722146,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":8231.137747523,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":8232.016639492,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":8232.994348357,"data":"[NbConvertApp] Writing 317599 bytes to __results__.html\n"}
+]

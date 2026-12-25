@@ -1,0 +1,463 @@
+{
+ "note": "Compiled from the records the Kaggle kernels wrote (paths below); it adds no new measurement. code_version = first 12 hex digits of the SHA-256 over the .py files under src/, scripts/ and tests/ (sorted by path) followed by requirements.txt; README.md (Provenance) gives the command. The Kaggle user name in input paths is replaced by <kaggle-user>.",
+ "code_version": "7b59e4da6465",
+ "features": {
+  "kernel": "airsec-compass-features",
+  "stage": "extract_features",
+  "code_version": "7b59e4da6465",
+  "python": "3.13.16",
+  "device": "cuda",
+  "torch": "2.11.0+cu130",
+  "args": {
+   "data": "/tmp/data/compass-xp",
+   "out": "/kaggle/working/features",
+   "limit": null,
+   "feature_sets": [
+    "densenet201",
+    "densenet201_hr",
+    "dinov2_vitb14",
+    "dinov2_vitb14_hr"
+   ],
+   "workers": 4
+  },
+  "download": [
+   {
+    "command": "df -h /tmp | tail -1",
+    "seconds": 0.0
+   },
+   {
+    "command": "curl -L --fail --retry 5 --silent --show-error -o COMPASS-XP.zip 'https://zenodo.org/records/2654887/files/COMPASS-XP.zip?download=1'",
+    "seconds": 2061.0
+   },
+   {
+    "command": "echo '4890fc31c562886511d375a5e7baa3e0  COMPASS-XP.zip' | md5sum -c -",
+    "seconds": 11.0
+   },
+   {
+    "command": "unzip -q COMPASS-XP.zip 'COMPASS-XP/meta.txt' 'COMPASS-XP/Colour/*' 'COMPASS-XP/Density/*' 'COMPASS-XP/Grey/*' 'COMPASS-XP/High/*' 'COMPASS-XP/Low/*'",
+    "seconds": 26.0
+   },
+   {
+    "command": "mkdir -p data && mv COMPASS-XP data/compass-xp && rm COMPASS-XP.zip",
+    "seconds": 1.0
+   },
+   {
+    "command": "ls data/compass-xp && du -sh data/compass-xp",
+    "seconds": 0.0
+   }
+  ],
+  "total_seconds": 1971.5,
+  "dataset": {
+   "doi": "10.5281/zenodo.2654887",
+   "version": "1.0.0",
+   "licence": "CC BY 4.0",
+   "labelled_scans": 1901,
+   "meta_sha256": "50ee364fe4e1250da5eb59e60356c12bd407e5a184d9cf8be551c7794ef00187",
+   "images_sha256": "95f6b2e28d73ae08cdf179b1399cea15b7931196373789d504f9ac0e1e06b6e6"
+  },
+  "record": "results/features/extract_features.json",
+  "console_log": "results/logs/kaggle_log_features.json"
+ },
+ "paper_pipeline": [
+  {
+   "kernel": "airsec-compass-paper-class-a",
+   "stage": "paper_pipeline",
+   "code_version": "7b59e4da6465",
+   "python": "3.13.18",
+   "cpus": 4,
+   "libraries": {
+    "numpy": "2.1.3",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.6.1",
+    "scipy": "1.16.3",
+    "joblib": "1.6.0",
+    "torch": "2.11.0+cpu",
+    "matplotlib": "3.10.0"
+   },
+   "args": {
+    "features": "/kaggle/input/notebooks/<kaggle-user>/airsec-compass-features/features",
+    "out": "/kaggle/working/results",
+    "protocols": [
+     "class"
+    ],
+    "seeds": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "models": [
+     "DT",
+     "RF",
+     "SVM",
+     "NN"
+    ],
+    "views": null,
+    "quick": false,
+    "jobs": 4,
+    "skip_tests": false
+   },
+   "total_seconds": 7683.3,
+   "runs": {
+    "class_seed0": {
+     "seconds": 4671.8,
+     "code_version": "7b59e4da6465"
+    },
+    "class_seed1": {
+     "seconds": 4490.7,
+     "code_version": "7b59e4da6465"
+    },
+    "class_seed2": {
+     "seconds": 4445.5,
+     "code_version": "7b59e4da6465"
+    },
+    "class_seed3": {
+     "seconds": 4519.9,
+     "code_version": "7b59e4da6465"
+    },
+    "class_seed4": {
+     "seconds": 3210.6,
+     "code_version": "7b59e4da6465"
+    }
+   },
+   "record": "results/logs/paper_pipeline_class-a.json",
+   "console_log": "results/logs/kaggle_log_class-a.json",
+   "tests_log": "results/logs/tests_class-a.log"
+  },
+  {
+   "kernel": "airsec-compass-paper-class-b",
+   "stage": "paper_pipeline",
+   "code_version": "7b59e4da6465",
+   "python": "3.13.18",
+   "cpus": 4,
+   "libraries": {
+    "numpy": "2.1.3",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.6.1",
+    "scipy": "1.16.3",
+    "joblib": "1.6.0",
+    "torch": "2.11.0+cpu",
+    "matplotlib": "3.10.0"
+   },
+   "args": {
+    "features": "/kaggle/input/notebooks/<kaggle-user>/airsec-compass-features/features",
+    "out": "/kaggle/working/results",
+    "protocols": [
+     "class"
+    ],
+    "seeds": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "models": [
+     "DT",
+     "RF",
+     "SVM",
+     "NN"
+    ],
+    "views": null,
+    "quick": false,
+    "jobs": 4,
+    "skip_tests": false
+   },
+   "total_seconds": 8403.6,
+   "runs": {
+    "class_seed5": {
+     "seconds": 5214.1,
+     "code_version": "7b59e4da6465"
+    },
+    "class_seed6": {
+     "seconds": 5196.9,
+     "code_version": "7b59e4da6465"
+    },
+    "class_seed7": {
+     "seconds": 4970.2,
+     "code_version": "7b59e4da6465"
+    },
+    "class_seed8": {
+     "seconds": 4975.7,
+     "code_version": "7b59e4da6465"
+    },
+    "class_seed9": {
+     "seconds": 3404.0,
+     "code_version": "7b59e4da6465"
+    }
+   },
+   "record": "results/logs/paper_pipeline_class-b.json",
+   "console_log": "results/logs/kaggle_log_class-b.json",
+   "tests_log": "results/logs/tests_class-b.log"
+  },
+  {
+   "kernel": "airsec-compass-paper-object-a",
+   "stage": "paper_pipeline",
+   "code_version": "7b59e4da6465",
+   "python": "3.13.18",
+   "cpus": 4,
+   "libraries": {
+    "numpy": "2.1.3",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.6.1",
+    "scipy": "1.16.3",
+    "joblib": "1.6.0",
+    "torch": "2.11.0+cpu",
+    "matplotlib": "3.10.0"
+   },
+   "args": {
+    "features": "/kaggle/input/notebooks/<kaggle-user>/airsec-compass-features/features",
+    "out": "/kaggle/working/results",
+    "protocols": [
+     "object"
+    ],
+    "seeds": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "models": [
+     "DT",
+     "RF",
+     "SVM",
+     "NN"
+    ],
+    "views": null,
+    "quick": false,
+    "jobs": 4,
+    "skip_tests": false
+   },
+   "total_seconds": 8212.7,
+   "runs": {
+    "object_seed0": {
+     "seconds": 5643.2,
+     "code_version": "7b59e4da6465"
+    },
+    "object_seed1": {
+     "seconds": 5597.4,
+     "code_version": "7b59e4da6465"
+    },
+    "object_seed2": {
+     "seconds": 5374.6,
+     "code_version": "7b59e4da6465"
+    },
+    "object_seed3": {
+     "seconds": 5323.3,
+     "code_version": "7b59e4da6465"
+    },
+    "object_seed4": {
+     "seconds": 2866.0,
+     "code_version": "7b59e4da6465"
+    }
+   },
+   "record": "results/logs/paper_pipeline_object-a.json",
+   "console_log": "results/logs/kaggle_log_object-a.json",
+   "tests_log": "results/logs/tests_object-a.log"
+  },
+  {
+   "kernel": "airsec-compass-paper-object-b",
+   "stage": "paper_pipeline",
+   "code_version": "7b59e4da6465",
+   "python": "3.13.18",
+   "cpus": 4,
+   "libraries": {
+    "numpy": "2.1.3",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.6.1",
+    "scipy": "1.16.3",
+    "joblib": "1.6.0",
+    "torch": "2.11.0+cpu",
+    "matplotlib": "3.10.0"
+   },
+   "args": {
+    "features": "/kaggle/input/notebooks/<kaggle-user>/airsec-compass-features/features",
+    "out": "/kaggle/working/results",
+    "protocols": [
+     "object"
+    ],
+    "seeds": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "models": [
+     "DT",
+     "RF",
+     "SVM",
+     "NN"
+    ],
+    "views": null,
+    "quick": false,
+    "jobs": 4,
+    "skip_tests": false
+   },
+   "total_seconds": 7837.3,
+   "runs": {
+    "object_seed5": {
+     "seconds": 4480.7,
+     "code_version": "7b59e4da6465"
+    },
+    "object_seed6": {
+     "seconds": 4979.2,
+     "code_version": "7b59e4da6465"
+    },
+    "object_seed7": {
+     "seconds": 4872.0,
+     "code_version": "7b59e4da6465"
+    },
+    "object_seed8": {
+     "seconds": 4519.7,
+     "code_version": "7b59e4da6465"
+    },
+    "object_seed9": {
+     "seconds": 3326.3,
+     "code_version": "7b59e4da6465"
+    }
+   },
+   "record": "results/logs/paper_pipeline_object-b.json",
+   "console_log": "results/logs/kaggle_log_object-b.json",
+   "tests_log": "results/logs/tests_object-b.log"
+  },
+  {
+   "kernel": "airsec-compass-paper-view-a",
+   "stage": "paper_pipeline",
+   "code_version": "7b59e4da6465",
+   "python": "3.13.18",
+   "cpus": 4,
+   "libraries": {
+    "numpy": "2.1.3",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.6.1",
+    "scipy": "1.16.3",
+    "joblib": "1.6.0",
+    "torch": "2.11.0+cpu",
+    "matplotlib": "3.10.0"
+   },
+   "args": {
+    "features": "/kaggle/input/notebooks/<kaggle-user>/airsec-compass-features/features",
+    "out": "/kaggle/working/results",
+    "protocols": [
+     "view"
+    ],
+    "seeds": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "models": [
+     "DT",
+     "RF",
+     "SVM",
+     "NN"
+    ],
+    "views": null,
+    "quick": false,
+    "jobs": 4,
+    "skip_tests": false
+   },
+   "total_seconds": 7943.2,
+   "runs": {
+    "view_seed0": {
+     "seconds": 4661.2,
+     "code_version": "7b59e4da6465"
+    },
+    "view_seed1": {
+     "seconds": 4475.6,
+     "code_version": "7b59e4da6465"
+    },
+    "view_seed2": {
+     "seconds": 4665.6,
+     "code_version": "7b59e4da6465"
+    },
+    "view_seed3": {
+     "seconds": 4644.2,
+     "code_version": "7b59e4da6465"
+    },
+    "view_seed4": {
+     "seconds": 3441.8,
+     "code_version": "7b59e4da6465"
+    }
+   },
+   "record": "results/logs/paper_pipeline_view-a.json",
+   "console_log": "results/logs/kaggle_log_view-a.json",
+   "tests_log": "results/logs/tests_view-a.log"
+  },
+  {
+   "kernel": "airsec-compass-paper-view-b",
+   "stage": "paper_pipeline",
+   "code_version": "7b59e4da6465",
+   "python": "3.13.16",
+   "cpus": 4,
+   "libraries": {
+    "numpy": "2.1.3",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.6.1",
+    "scipy": "1.16.3",
+    "joblib": "1.6.0",
+    "torch": "2.11.0+cu130",
+    "matplotlib": "3.10.0"
+   },
+   "args": {
+    "features": "/kaggle/input/airsec-compass-features/features",
+    "out": "/kaggle/working/results",
+    "protocols": [
+     "view"
+    ],
+    "seeds": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "models": [
+     "DT",
+     "RF",
+     "SVM",
+     "NN"
+    ],
+    "views": null,
+    "quick": false,
+    "jobs": 4,
+    "skip_tests": false
+   },
+   "total_seconds": 8222.5,
+   "runs": {
+    "view_seed5": {
+     "seconds": 4879.7,
+     "code_version": "7b59e4da6465"
+    },
+    "view_seed6": {
+     "seconds": 5012.8,
+     "code_version": "7b59e4da6465"
+    },
+    "view_seed7": {
+     "seconds": 5361.6,
+     "code_version": "7b59e4da6465"
+    },
+    "view_seed8": {
+     "seconds": 5008.1,
+     "code_version": "7b59e4da6465"
+    },
+    "view_seed9": {
+     "seconds": 3316.1,
+     "code_version": "7b59e4da6465"
+    }
+   },
+   "record": "results/logs/paper_pipeline_view-b.json",
+   "console_log": "results/logs/kaggle_log_view-b.json",
+   "tests_log": "results/logs/tests_view-b.log"
+  }
+ ],
+ "totals": {
+  "runs": 30,
+  "model_kernel_seconds": 48302.6
+ }
+}

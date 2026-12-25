@@ -1,0 +1,56 @@
+[{"stream_name":"stdout","time":1.338135937,"data":"$ df -h /tmp | tail -1\n"}
+,{"stream_name":"stdout","time":1.359962628,"data":"overlay         8.0T  5.6T  2.5T  70% /\n"}
+,{"stream_name":"stdout","time":1.3604007679999999,"data":"  (0 s)\n"}
+,{"stream_name":"stdout","time":1.360421631,"data":"$ curl -L --fail --retry 5 --silent --show-error -o COMPASS-XP.zip 'https://zenodo.org/records/2654887/files/COMPASS-XP.zip?download=1'\n"}
+,{"stream_name":"stdout","time":2062.168780041,"data":"  (2061 s)\n"}
+,{"stream_name":"stdout","time":2062.168839894,"data":"$ echo '4890fc31c562886511d375a5e7baa3e0  COMPASS-XP.zip' | md5sum -c -\n"}
+,{"stream_name":"stdout","time":2073.442107532,"data":"COMPASS-XP.zip: OK\n"}
+,{"stream_name":"stdout","time":2073.442693645,"data":"  (11 s)\n"}
+,{"stream_name":"stdout","time":2073.442717183,"data":"$ unzip -q COMPASS-XP.zip 'COMPASS-XP/meta.txt' 'COMPASS-XP/Colour/*' 'COMPASS-XP/Density/*' 'COMPASS-XP/Grey/*' 'COMPASS-XP/High/*' 'COMPASS-XP/Low/*'\n"}
+,{"stream_name":"stdout","time":2099.329491523,"data":"  (26 s)\n"}
+,{"stream_name":"stdout","time":2099.329533144,"data":"$ mkdir -p data \u0026\u0026 mv COMPASS-XP data/compass-xp \u0026\u0026 rm COMPASS-XP.zip\n"}
+,{"stream_name":"stdout","time":2100.240091437,"data":"  (1 s)\n"}
+,{"stream_name":"stdout","time":2100.240123518,"data":"$ ls data/compass-xp \u0026\u0026 du -sh data/compass-xp\n"}
+,{"stream_name":"stdout","time":2100.253382788,"data":"Colour\n"}
+,{"stream_name":"stdout","time":2100.253406631,"data":"Density\n"}
+,{"stream_name":"stdout","time":2100.253412277,"data":"Grey\n"}
+,{"stream_name":"stdout","time":2100.253417108,"data":"High\n"}
+,{"stream_name":"stdout","time":2100.253421801,"data":"Low\n"}
+,{"stream_name":"stdout","time":2100.253432845,"data":"meta.txt\n"}
+,{"stream_name":"stdout","time":2100.288880592,"data":"3.0G\tdata/compass-xp\n"}
+,{"stream_name":"stdout","time":2100.2893452,"data":"  (0 s)\n"}
+,{"stream_name":"stdout","time":2100.30116944,"data":"code version 7b59e4da6465 args ['--data', '/tmp/data/compass-xp']\n"}
+,{"stream_name":"stdout","time":2120.037323976,"data":"device cuda Tesla T4\n"}
+,{"stream_name":"stdout","time":2129.399985801,"data":"{\"doi\": \"10.5281/zenodo.2654887\", \"version\": \"1.0.0\", \"licence\": \"CC BY 4.0\", \"labelled_scans\": 1901, \"meta_sha256\": \"50ee364fe4e1250da5eb59e60356c12bd407e5a184d9cf8be551c7794ef00187\", \"images_sha256\": \"95f6b2e28d73ae08cdf179b1399cea15b7931196373789d504f9ac0e1e06b6e6\"}\n"}
+,{"stream_name":"stdout","time":2130.059915664,"data":"{\"Colour\": {\"modes\": {\"RGB\": 1901}, \"unique_sizes\": 84, \"width_range\": [159, 1183], \"height_range\": [580, 580]}, \"Density\": {\"modes\": {\"L\": 1901}, \"unique_sizes\": 84, \"width_range\": [159, 1183], \"height_range\": [580, 580]}, \"Grey\": {\"modes\": {\"RGB\": 1901}, \"unique_sizes\": 84, \"width_range\": [159, 1183], \"height_range\": [580, 580]}, \"High\": {\"modes\": {\"L\": 1901}, \"unique_sizes\": 84, \"width_range\": [159, 1183], \"height_range\": [580, 580]}, \"Low\": {\"modes\": {\"L\": 1901}, \"unique_sizes\": 84, \"width_range\": [159, 1183], \"height_range\": [580, 580]}}\n"}
+,{"stream_name":"stdout","time":2137.081013549,"data":"Downloading: \"https://download.pytorch.org/models/densenet201-c1103571.pth\" to /root/.cache/torch/hub/checkpoints/densenet201-c1103571.pth\n"}
+,{"stream_name":"stderr","time":2137.7723639,"data":"\r  0%|          | 0.00/77.4M [00:00\u003c?, ?B/s]\r 11%|█         | 8.62M/77.4M [00:00\u003c00:00, 90.0MB/s]\r 38%|███▊      | 29.1M/77.4M [00:00\u003c00:00, 163MB/s] \r 64%|██████▎   | 49.2M/77.4M [00:00\u003c00:00, 185MB/s]\r 89%|████████▉ | 69.1M/77.4M [00:00\u003c00:00, 194MB/s]\r100%|██████████| 77.4M/77.4M [00:00\u003c00:00, 185MB/s]\n"}
+,{"stream_name":"stdout","time":2164.516260915,"data":"densenet201/Colour (1901, 1920) 26.3s\n"}
+,{"stream_name":"stdout","time":2183.852425192,"data":"densenet201/Density (1901, 1920) 19.3s\n"}
+,{"stream_name":"stdout","time":2205.672875686,"data":"densenet201/Grey (1901, 1920) 21.8s\n"}
+,{"stream_name":"stdout","time":2225.672152508,"data":"densenet201/High (1901, 1920) 20.0s\n"}
+,{"stream_name":"stdout","time":2246.390814093,"data":"densenet201/Low (1901, 1920) 20.7s\n"}
+,{"stream_name":"stdout","time":2401.040809571,"data":"densenet201_hr/Colour (1901, 3840) 154.1s\n"}
+,{"stream_name":"stdout","time":2553.209643158,"data":"densenet201_hr/Density (1901, 3840) 152.2s\n"}
+,{"stream_name":"stdout","time":2705.615089069,"data":"densenet201_hr/Grey (1901, 3840) 152.4s\n"}
+,{"stream_name":"stdout","time":2857.837696611,"data":"densenet201_hr/High (1901, 3840) 152.2s\n"}
+,{"stream_name":"stdout","time":3010.138095771,"data":"densenet201_hr/Low (1901, 3840) 152.3s\n"}
+,{"stream_name":"stderr","time":3015.817894053,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":3054.706547719,"data":"dinov2_vitb14/Colour (1901, 1536) 35.5s\n"}
+,{"stream_name":"stdout","time":3087.766485107,"data":"dinov2_vitb14/Density (1901, 1536) 33.1s\n"}
+,{"stream_name":"stdout","time":3120.773501997,"data":"dinov2_vitb14/Grey (1901, 1536) 33.0s\n"}
+,{"stream_name":"stdout","time":3153.795659445,"data":"dinov2_vitb14/High (1901, 1536) 33.0s\n"}
+,{"stream_name":"stdout","time":3186.508670894,"data":"dinov2_vitb14/Low (1901, 1536) 32.7s\n"}
+,{"stream_name":"stdout","time":3363.705964303,"data":"dinov2_vitb14_hr/Colour (1901, 2304) 175.6s\n"}
+,{"stream_name":"stdout","time":3538.087557701,"data":"dinov2_vitb14_hr/Density (1901, 2304) 174.4s\n"}
+,{"stream_name":"stdout","time":3712.826433194,"data":"dinov2_vitb14_hr/Grey (1901, 2304) 174.7s\n"}
+,{"stream_name":"stdout","time":3886.593770773,"data":"dinov2_vitb14_hr/High (1901, 2304) 173.8s\n"}
+,{"stream_name":"stdout","time":4061.529455453,"data":"dinov2_vitb14_hr/Low (1901, 2304) 174.9s\n"}
+,{"stream_name":"stdout","time":4091.26139357,"data":"done 1971.5 s\n"}
+,{"stream_name":"stderr","time":4100.487240494,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":4100.487278207,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":4100.796764419,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":4100.796793192,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":4101.804507262,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":4102.94774337,"data":"[NbConvertApp] Writing 318100 bytes to __results__.html\n"}
+]

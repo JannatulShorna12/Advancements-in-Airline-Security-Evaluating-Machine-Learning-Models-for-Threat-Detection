@@ -1,0 +1,256 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the paper below."
+title: "Advancements in Airline Security: Evaluating Machine Learning Models for Threat Detection"
+type: software
+license: MIT
+version: 1.0.0
+repository-code: "https://github.com/JannatulShorna12/Advancements-in-Airline-Security-Evaluating-Machine-Learning-Models-for-Threat-Detection"
+abstract: >-
+  Code, results and figures reproducing the paper "Advancements in Airline Security: Evaluating
+  Machine Learning Models for Threat Detection" (The American Journal of Engineering and
+  Technology, 2024). The paper's Decision Tree, Random Forest, SVM and neural network pipeline
+  (Min-Max scaling, chi-square and RFE from 30 to 20 features, grid search with 5-fold
+  cross-validation, 70/30 split) is run on the public COMPASS-XP baggage X-ray dataset (1,901
+  scans of 501 real objects, labelled dangerous or safe), with frozen DenseNet-201 and DINOv2
+  features as inputs. Three split protocols (unseen objects, unseen categories, random scans) are
+  each repeated over ten splits, with 95 % cluster-bootstrap intervals. Every table and figure is
+  rebuilt from the stored runs and test predictions, without the dataset or any model training.
+keywords:
+  - aviation security
+  - airline security
+  - threat detection
+  - X-ray baggage screening
+  - COMPASS-XP
+  - machine learning
+  - decision tree
+  - random forest
+  - support vector machine
+  - neural network
+  - reproducibility
+authors:
+  - family-names: Shorna
+    given-names: Jannatul Ferdous
+    affiliation: Florida Atlantic University
+preferred-citation:
+  type: article
+  title: "Advancements in Airline Security: Evaluating Machine Learning Models for Threat Detection"
+  authors:
+    - family-names: Mahmud
+      given-names: Fuad
+      affiliation: Gannon University
+    - family-names: Badruddowza
+      affiliation: Gannon University
+    - family-names: Sarker
+      given-names: Md Shohail Uddin
+      affiliation: Gannon University
+    - family-names: Al Mamun
+      given-names: Abdullah
+      affiliation: Gannon University
+    - family-names: Alam
+      given-names: Md Khorshed
+      affiliation: New Jersey City University
+    - family-names: Hasan
+      given-names: Md Tarek
+      affiliation: New Jersey City University
+    - family-names: Choudhury
+      given-names: Mashaeikh Zaman Md. Eftakhar
+      affiliation: Bangladesh University of Professional (BUP)
+    - family-names: Shorna
+      given-names: Jannatul Ferdous
+      affiliation: Florida Atlantic University
+  journal: "The American Journal of Engineering and Technology"
+  publisher:
+    name: The USA Journals
+  issn: "2689-0984"
+  volume: 6
+  issue: 10
+  start: 86
+  end: 99
+  year: 2024
+  month: 10
+  keywords:
+    - Machine Learning
+    - Decision Tree (DT)
+    - Random Forest (RF)
+    - Support Vector Machine (SVM)
+    - Neural Network (NN)
+    - Airline Security
+    - Predictive Modeling
+    - Classification Algorithms
+  doi: "10.37547/tajet/Volume06Issue10-10"
+  url: "https://doi.org/10.37547/tajet/Volume06Issue10-10"
+references:
+  - type: data
+    title: "COMPASS-XP"
+    authors:
+      - family-names: Griffin
+        given-names: L. D.
+      - family-names: Caldwell
+        given-names: M.
+      - family-names: Andrews
+        given-names: J. T. A.
+    publisher:
+      name: Zenodo
+    version: 1.0.0
+    year: 2019
+    doi: "10.5281/zenodo.2654887"
+    url: "https://doi.org/10.5281/zenodo.2654887"
+    license: CC-BY-4.0
+  - type: conference-paper
+    title: "DARE-FS: A Selector-Agnostic Operator for Detecting and Repairing Class-Specific Feature-Selection Harm"
+    authors:
+      - family-names: Ahmed
+        given-names: Tanvir
+      - family-names: Shorna
+        given-names: Jannatul Ferdous
+      - family-names: Akash
+        given-names: Md Mahbubur Rahman
+      - family-names: Alam
+        given-names: Md Khorshed
+      - family-names: Hasan
+        given-names: Md Tarek
+    collection-title: "2026 IEEE 38th International Conference on Tools with Artificial Intelligence (ICTAI)"
+    collection-type: proceedings
+    publisher:
+      name: IEEE
+    start: 164
+    end: 171
+    year: 2026
+    doi: "10.1109/ICTAI70596.2026.00031"
+    url: "https://doi.org/10.1109/ICTAI70596.2026.00031"
+  - type: conference-paper
+    title: "A Data-Driven Leveraging Random Forest Framework for Credit Card Fraud Detection"
+    authors:
+      - family-names: Islam
+        given-names: Musfikul
+      - family-names: Rahman
+        given-names: Siddikur
+      - family-names: Niha
+        given-names: Sammy Akter
+      - family-names: Abid
+        given-names: Md Amzad Sadik
+      - family-names: Shorna
+        given-names: Jannatul Ferdous
+      - family-names: Hasan
+        given-names: Md. Tahabib
+      - family-names: Jaman
+        given-names: Md Shahadat
+    collection-title: "2026 IEEE 18th International Conference on Computational Intelligence and Communication Networks (CICN)"
+    collection-type: proceedings
+    publisher:
+      name: IEEE
+    start: 1856
+    end: 1861
+    year: 2026
+    doi: "10.1109/CICN70047.2026.11594295"
+    url: "https://doi.org/10.1109/CICN70047.2026.11594295"
+  - type: article
+    title: "Multimodal Deepfake Detection Using Transformer-Based Large Language Models: A Path Toward Secure Media and Clinical Integrity"
+    authors:
+      - family-names: Thakur
+        given-names: Kutub
+      - family-names: Sayed
+        given-names: Md Abu
+      - family-names: Tisha
+        given-names: Sanjida Akter
+      - family-names: Alam
+        given-names: Md Khorshed
+      - family-names: Hasan
+        given-names: Md Tarek
+      - family-names: Shorna
+        given-names: Jannatul Ferdous
+      - family-names: Afrin
+        given-names: Sadia
+      - family-names: George
+        given-names: Md Zahin Hossain
+      - family-names: Ayon
+        given-names: Eftekhar Hossain
+    journal: "The American Journal of Engineering and Technology"
+    volume: 7
+    issue: 5
+    start: 169
+    end: 177
+    year: 2025
+    doi: "10.37547/tajet/Volume07Issue05-16"
+    url: "https://doi.org/10.37547/tajet/Volume07Issue05-16"
+  - type: article
+    title: "Real-Time Malware Detection in Cloud Infrastructures Using Convolutional Neural Networks: A Deep Learning Framework for Enhanced Cybersecurity"
+    authors:
+      - family-names: Al Mamun
+        given-names: Abdullah
+      - family-names: Nath
+        given-names: Ayan
+      - family-names: Dey
+        given-names: Sonjoy Kumar
+      - family-names: Nath
+        given-names: Paresh Chandra
+      - family-names: Rahman
+        given-names: Md Mohibur
+      - family-names: Shorna
+        given-names: Jannatul Ferdous
+      - family-names: Anjum
+        given-names: Nafis
+    journal: "The American Journal of Engineering and Technology"
+    volume: 7
+    issue: 3
+    start: 252
+    end: 261
+    year: 2025
+    doi: "10.37547/tajet/Volume07Issue03-23"
+    url: "https://doi.org/10.37547/tajet/Volume07Issue03-23"
+  - type: article
+    title: "Enhancing Credit Risk Management with Machine Learning: A Comparative Study of Predictive Models for Credit Default Prediction"
+    authors:
+      - family-names: Nguyen
+        given-names: Quoc Giang
+      - family-names: Nguyen
+        given-names: Linh Hoang
+      - family-names: Hosen
+        given-names: Md Monir
+      - family-names: Rasel
+        given-names: Mohammad
+      - family-names: Shorna
+        given-names: Jannatul Ferdous
+      - family-names: Mia
+        given-names: Md Sakib
+      - family-names: Khan
+        given-names: Sajidul Islam
+    journal: "The American Journal of Applied Sciences"
+    volume: 7
+    issue: 1
+    start: 21
+    end: 30
+    year: 2025
+    doi: "10.37547/tajas/Volume07Issue01-04"
+    url: "https://doi.org/10.37547/tajas/Volume07Issue01-04"
+  - type: article
+    title: "Transforming Banking Security: The Role of Deep Learning in Fraud Detection Systems"
+    authors:
+      - family-names: Al-Imran
+        given-names: Md
+      - family-names: Ayon
+        given-names: Eftekhar Hossain
+      - family-names: Islam
+        given-names: Md Rashedul
+      - family-names: Mahmud
+        given-names: Fuad
+      - family-names: Akter
+        given-names: Sharmin
+      - family-names: Alam
+        given-names: Md Khorshed
+      - family-names: Hasan
+        given-names: Md Tarek
+      - family-names: Afrin
+        given-names: Sadia
+      - family-names: Shorna
+        given-names: Jannatul Ferdous
+      - family-names: Aziz
+        given-names: Md Munna
+    journal: "The American Journal of Engineering and Technology"
+    volume: 6
+    issue: 11
+    start: 20
+    end: 32
+    year: 2024
+    doi: "10.37547/tajet/Volume06Issue11-04"
+    url: "https://doi.org/10.37547/tajet/Volume06Issue11-04"

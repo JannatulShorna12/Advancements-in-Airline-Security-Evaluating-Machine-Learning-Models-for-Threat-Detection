@@ -1,0 +1,209 @@
+{
+  "stage": "extract_features",
+  "code_version": "7b59e4da6465",
+  "config": {
+    "data": "/tmp/data/compass-xp",
+    "out": "/kaggle/working/features",
+    "limit": null,
+    "feature_sets": [
+      "densenet201",
+      "densenet201_hr",
+      "dinov2_vitb14",
+      "dinov2_vitb14_hr"
+    ],
+    "workers": 4
+  },
+  "device": "cuda",
+  "torch": "2.11.0+cu130",
+  "python": "3.13.16",
+  "dataset": {
+    "doi": "10.5281/zenodo.2654887",
+    "version": "1.0.0",
+    "licence": "CC BY 4.0",
+    "labelled_scans": 1901,
+    "meta_sha256": "50ee364fe4e1250da5eb59e60356c12bd407e5a184d9cf8be551c7794ef00187",
+    "images_sha256": "95f6b2e28d73ae08cdf179b1399cea15b7931196373789d504f9ac0e1e06b6e6"
+  },
+  "scans": 1901,
+  "positives": 258,
+  "objects": 501,
+  "classes": 369,
+  "image_info": {
+    "Colour": {
+      "modes": {
+        "RGB": 1901
+      },
+      "unique_sizes": 84,
+      "width_range": [
+        159,
+        1183
+      ],
+      "height_range": [
+        580,
+        580
+      ]
+    },
+    "Density": {
+      "modes": {
+        "L": 1901
+      },
+      "unique_sizes": 84,
+      "width_range": [
+        159,
+        1183
+      ],
+      "height_range": [
+        580,
+        580
+      ]
+    },
+    "Grey": {
+      "modes": {
+        "RGB": 1901
+      },
+      "unique_sizes": 84,
+      "width_range": [
+        159,
+        1183
+      ],
+      "height_range": [
+        580,
+        580
+      ]
+    },
+    "High": {
+      "modes": {
+        "L": 1901
+      },
+      "unique_sizes": 84,
+      "width_range": [
+        159,
+        1183
+      ],
+      "height_range": [
+        580,
+        580
+      ]
+    },
+    "Low": {
+      "modes": {
+        "L": 1901
+      },
+      "unique_sizes": 84,
+      "width_range": [
+        159,
+        1183
+      ],
+      "height_range": [
+        580,
+        580
+      ]
+    }
+  },
+  "shapes": {
+    "densenet201/Colour": [
+      1901,
+      1920
+    ],
+    "densenet201/Density": [
+      1901,
+      1920
+    ],
+    "densenet201/Grey": [
+      1901,
+      1920
+    ],
+    "densenet201/High": [
+      1901,
+      1920
+    ],
+    "densenet201/Low": [
+      1901,
+      1920
+    ],
+    "densenet201_hr/Colour": [
+      1901,
+      3840
+    ],
+    "densenet201_hr/Density": [
+      1901,
+      3840
+    ],
+    "densenet201_hr/Grey": [
+      1901,
+      3840
+    ],
+    "densenet201_hr/High": [
+      1901,
+      3840
+    ],
+    "densenet201_hr/Low": [
+      1901,
+      3840
+    ],
+    "dinov2_vitb14/Colour": [
+      1901,
+      1536
+    ],
+    "dinov2_vitb14/Density": [
+      1901,
+      1536
+    ],
+    "dinov2_vitb14/Grey": [
+      1901,
+      1536
+    ],
+    "dinov2_vitb14/High": [
+      1901,
+      1536
+    ],
+    "dinov2_vitb14/Low": [
+      1901,
+      1536
+    ],
+    "dinov2_vitb14_hr/Colour": [
+      1901,
+      2304
+    ],
+    "dinov2_vitb14_hr/Density": [
+      1901,
+      2304
+    ],
+    "dinov2_vitb14_hr/Grey": [
+      1901,
+      2304
+    ],
+    "dinov2_vitb14_hr/High": [
+      1901,
+      2304
+    ],
+    "dinov2_vitb14_hr/Low": [
+      1901,
+      2304
+    ]
+  },
+  "seconds": {
+    "densenet201/Colour": 26.3,
+    "densenet201/Density": 19.3,
+    "densenet201/Grey": 21.8,
+    "densenet201/High": 20.0,
+    "densenet201/Low": 20.7,
+    "densenet201_hr/Colour": 154.1,
+    "densenet201_hr/Density": 152.2,
+    "densenet201_hr/Grey": 152.4,
+    "densenet201_hr/High": 152.2,
+    "densenet201_hr/Low": 152.3,
+    "dinov2_vitb14/Colour": 35.5,
+    "dinov2_vitb14/Density": 33.1,
+    "dinov2_vitb14/Grey": 33.0,
+    "dinov2_vitb14/High": 33.0,
+    "dinov2_vitb14/Low": 32.7,
+    "dinov2_vitb14_hr/Colour": 175.6,
+    "dinov2_vitb14_hr/Density": 174.4,
+    "dinov2_vitb14_hr/Grey": 174.7,
+    "dinov2_vitb14_hr/High": 173.8,
+    "dinov2_vitb14_hr/Low": 174.9,
+    "summary30": 21.3
+  },
+  "total_seconds": 1971.5
+}
